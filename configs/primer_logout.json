@@ -1,0 +1,35 @@
+{
+  "name": "primer",
+  "csv": "data/primer_raw.csv",
+  "ei": [
+    "kode_responden"
+  ],
+  "nsa": [
+    "waktu_isi"
+  ],
+  "numeric_qid": [
+    "usia",
+    "jam_internet",
+    "jumlah_akun"
+  ],
+  "categorical_qid": [
+    "gender",
+    "pendidikan",
+    "pekerjaan"
+  ],
+  "sa": "lupa_logout",
+  "numeric_bounds": {
+    "usia": [
+      17,
+      70
+    ],
+    "jam_internet": [
+      0,
+      24
+    ],
+    "jumlah_akun": [
+      1,
+      50
+    ]
+  }
+}
